@@ -4,16 +4,17 @@ This is your private repo for CYB101. You'll keep every project's answer file he
 
 ## Set up (once)
 
-1. At the top of the template page, click **Use this template → Create a new repository**.
+1. Sign in to GitHub. At the top right of the template page, click the green **Use this template** button, then **Create a new repository**.
 2. Name it `cyb101-coursework` and choose **Private**. Click **Create repository**.
-3. In your new repo, go to **Settings → Collaborators → Add people**, and add `codepathreview`.
+3. In your new repo, click the **Settings** tab, then **Collaborators** in the left sidebar, then **Add people** (GitHub may ask for your password first). Add `codepathreview`. The invite shows as pending until it's accepted; that's expected.
 
 ## For each project
 
 1. On the project page, copy the **answer template**.
 2. Go to your repo's main page and click **Add file → Create new file**.
 3. Name the file exactly as the project page says, for example `answers/the-hunt.md`. Typing `answers/` creates the folder, or adds to it if it's already there. Check that the path above the editor shows the folder name `answers` only once.
-4. Paste the template, fill in every field, and click **Commit changes**.
-5. Submit this repo's link on the course portal.
+4. Paste the template and fill in every field, replacing the text in square brackets and any `paste here`.
+5. Click **Commit changes…**, keep **Commit directly to the `main` branch** selected, then click **Commit changes** again. To edit the file later, open it, click the pencil icon (**Edit this file**), and commit the same way.
+6. Copy this repo's link from your browser's address bar on the repo's main page (not the file or the `answers` folder), and submit it on the course portal.
 
 Paste text only: commands, their output, flags and your answers. Don't add images. A file with a different name can't be graded.
