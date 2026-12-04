@@ -14,7 +14,7 @@ This is your private repo for CYB101. You'll keep every project's submission fil
 2. Go to your repo's main page and click **Add file → Create new file**.
 3. Name the file exactly as the project page says, for example `submissions/the-hunt.md`. Typing `submissions/` creates the folder, or adds to it if it's already there. Check that the path above the editor shows the folder name `submissions` only once.
 4. Paste the template and fill in every field, replacing the text in square brackets and any `paste here`.
-5. Click **Commit changes…**, keep **Commit directly to the `main` branch** selected, then click **Commit changes** again. To edit the file later, open it, click the pencil icon (**Edit this file**), and commit the same way.
+5. Click **Commit changes…**, keep **Commit directly to the `main` branch** selected, then click **Commit changes** again. To edit the file later, open it, click the pencil icon (**Edit this file**), and commit the same way, then submit the link again (step 6).
 6. Copy this repo's link from your browser's address bar on the repo's main page (not the file or the `submissions` folder), and submit it on the course portal.
 
 Paste text only: commands, their output, flags and your answers. Don't add images. A file with a different name can't be graded.
